@@ -157,5 +157,3 @@ MODEL_PATH = "resnet50_cloud_finetuned.pth"
 This project is provided as-is for educational and research purposes.
 
 ---
-
-Made with ❤️ and PyTorch.
